@@ -3,14 +3,12 @@
     <!-- Left Section -->
     <td valign="top" width="50%">
 
-<h1>👋 Hey, I'm Marc!</h1>
+<h1>Hey, I'm Marc!</h1>
 
-### 🧭 About Me
-- 💡 Passionate in software engineering, AI, and data science.  
-- 📚 Currently pursuing a bachelor's in Computer Science @ University of the Philippines Los Baños.  
-- 🧠 Curious and driven to learn new technologies.  
-
-![GIF](https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Smiling_Creeper_Exploding.gif/revision/latest/scale-to-width-down/985?cb=20220717124541)
+### About Me
+- Software engineering, AI, and data science.  
+- Computer Science @ University of the Philippines Los Baños
+- Curious and always driven to learn new technologies.  
 
   </td>
 
