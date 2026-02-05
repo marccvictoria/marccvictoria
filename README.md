@@ -6,9 +6,8 @@
 <h1>Hey, I'm Marc!</h1>
 
 ### About Me
-- Software engineering, AI, and data science.  
-- Computer Science @ University of the Philippines Los Baños
-- Curious and always driven to learn new technologies.  
+- Software engineering, AI, and data science.
+- Computer Science Undergrad @ University of the Philippines— Los Baños.
 
   </td>
 
