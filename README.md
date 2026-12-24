@@ -1,55 +1,28 @@
-<table>
-  <tr>
-    <!-- Left Section -->
-    <td valign="top" width="50%">
+```console
+[marc@github ~]$ neofetch
 
-<h1>Hey, I'm Marc!</h1>
-
-### About Me
-- Software engineering, AI, and data science.
-- Computer Science Undergrad @ University of the Philippines— Los Baños.
-
-  </td>
-
-  <!-- Right Section -->
-  <td valign="top" width="50%">
-
-### Tech Stack
-
-#### Programming Languages
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="30" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="30" alt="C++"/>
+                  ____,,,,---'''```|
+ ____,,,,---'''```########""""""|##|         User-Info
+||#######"""""""                |##|         ├─ Role : Computer Science Undergrad
+||##|                           |##|         ├─ University : University of the Philippines Los Baños
+ ||##|                           |##|        ├─ Interests : Software Eng, AI, Data Science
+ ||##|                           |##|        ├─ Stack: Python, R, JavaScript, Java, C, Rust 
+ ||##|                           |##|        └─ Tools: Git, Github, Linux
+  ||##|                          |##|       
+  ||##|                          |##|        
+  ||##|                 ____,,,--'##|        
+   ||##|_____,,,---'''``######____,,|_     
+   ||########____,,,,---''''``[][][]  \_    
+   ||,,--''```[][][][][][][][][][][][]  \_   
+    \\   [][][][][][][][][][][][][][][]   \_
+     \\   [][][][][][][][][]  __,,,--.       \
+      \\   [][][][][]    .--'''       \       \
+       \\   [][]          \     __,,--'  __,,--'|
+        \\                 `--'''  __,,--''__,,-'
+         \\            __,,,--'''__,,--'''
+          \\__,,,--''''__,,,--'''
+           `--,,,--''''
+```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marccvictoria/marccvictoria/output/skyline.svg" alt="Marc's GitHub contributions drawn as an ASCII city" width="100%"/>
 </p>
-
-#### Frontend Development
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="30" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="30" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30" alt="React"/>
-</p>
-
-#### Tools & Platforms
-<p>
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="30" alt="Arduino"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="30" alt="Git"/>
-  <img src="https://www.svgrepo.com/show/373595/firebase.svg" width="30" alt="Firebase"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="30" alt="Figma"/>
-</p>
-
-#### Data Science & AI
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="30" alt="Pandas"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="30" alt="Scikit-learn"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="30" alt="PyTorch"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="30" alt="Seaborn"/>
-</p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=marccvictoria&theme=tokyonight&border_radius=10" width="90%"/>
-<p> </p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=marccvictoria&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
-
-  </td>
-  </tr>
-</table>
